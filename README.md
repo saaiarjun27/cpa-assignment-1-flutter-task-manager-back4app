@@ -15,10 +15,12 @@ A Flutter-based CRUD application that utilizes Back4App (BaaS) for seamless back
 * **Database:** Back4App Cloud NoSQL Database
 
 ## 📸 Screenshots
-1. Login Screen
+1. Login Screen:
+
 ![alt text](image.png)
 
-2. Task Screen
+2. Task Screen:
+
 ![alt text](image-1.png)
 
 
